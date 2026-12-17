@@ -1,0 +1,565 @@
+{
+  "config": {
+    "training_episodes_per_agent": 30000,
+    "train_seed": 7,
+    "validation_objects": 240,
+    "held_out_test_objects": 600,
+    "test_seed": 999,
+    "note": "All objects and physics are synthetic simulations."
+  },
+  "learning_curve_domain_randomised": [
+    {
+      "episode": 0,
+      "val_success": 0.3125
+    },
+    {
+      "episode": 2500,
+      "val_success": 0.7916666666666666
+    },
+    {
+      "episode": 5000,
+      "val_success": 0.8583333333333333
+    },
+    {
+      "episode": 7500,
+      "val_success": 0.8666666666666667
+    },
+    {
+      "episode": 10000,
+      "val_success": 0.9791666666666666
+    },
+    {
+      "episode": 12500,
+      "val_success": 0.9916666666666667
+    },
+    {
+      "episode": 15000,
+      "val_success": 0.9875
+    },
+    {
+      "episode": 17500,
+      "val_success": 0.9666666666666667
+    },
+    {
+      "episode": 20000,
+      "val_success": 1.0
+    },
+    {
+      "episode": 22500,
+      "val_success": 0.9791666666666666
+    },
+    {
+      "episode": 25000,
+      "val_success": 1.0
+    },
+    {
+      "episode": 27500,
+      "val_success": 0.9875
+    },
+    {
+      "episode": 30000,
+      "val_success": 1.0
+    }
+  ],
+  "learning_curve_no_randomisation": [
+    {
+      "episode": 0,
+      "val_success": 0.3125
+    },
+    {
+      "episode": 2500,
+      "val_success": 0.8958333333333334
+    },
+    {
+      "episode": 5000,
+      "val_success": 0.9833333333333333
+    },
+    {
+      "episode": 7500,
+      "val_success": 0.9916666666666667
+    },
+    {
+      "episode": 10000,
+      "val_success": 0.9791666666666666
+    },
+    {
+      "episode": 12500,
+      "val_success": 0.9916666666666667
+    },
+    {
+      "episode": 15000,
+      "val_success": 0.9916666666666667
+    },
+    {
+      "episode": 17500,
+      "val_success": 0.975
+    },
+    {
+      "episode": 20000,
+      "val_success": 0.9958333333333333
+    },
+    {
+      "episode": 22500,
+      "val_success": 0.9833333333333333
+    },
+    {
+      "episode": 25000,
+      "val_success": 0.9875
+    },
+    {
+      "episode": 27500,
+      "val_success": 0.9916666666666667
+    },
+    {
+      "episode": 30000,
+      "val_success": 0.9958333333333333
+    }
+  ],
+  "held_out_results": {
+    "rl_domain_randomised": {
+      "episodes": 600,
+      "success_rate": 0.9866666666666667,
+      "drop_rate": 0.011666666666666667,
+      "crush_rate": 0.0016666666666666668,
+      "significant_slip_rate": 0.04,
+      "mean_slip": 0.019611346946364388,
+      "mean_energy": 76.79513333333334,
+      "mean_peak_force": 9.025,
+      "mean_reward": 10.519210553245985,
+      "fragile_crush_rate": 0.005,
+      "by_category": {
+        "fragile_glass": {
+          "episodes": 100,
+          "success_rate": 0.99,
+          "drop_rate": 0.0,
+          "crush_rate": 0.01,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.0006,
+          "mean_energy": 60.69539999999999,
+          "mean_peak_force": 6.945,
+          "mean_reward": 10.88126955617177
+        },
+        "soft_fruit": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.008100000000000001,
+          "mean_energy": 56.96849999999999,
+          "mean_peak_force": 6.615,
+          "mean_reward": 11.016001969960527
+        },
+        "slippery_bottle": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.05,
+          "mean_slip": 0.01932450417775761,
+          "mean_energy": 118.48099999999998,
+          "mean_peak_force": 12.94,
+          "mean_reward": 10.50092998328897
+        },
+        "heavy_tool": {
+          "episodes": 100,
+          "success_rate": 0.94,
+          "drop_rate": 0.06,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.15,
+          "mean_slip": 0.05217533439394269,
+          "mean_energy": 92.5143,
+          "mean_peak_force": 10.795,
+          "mean_reward": 9.273212662424228
+        },
+        "rigid_box": {
+          "episodes": 100,
+          "success_rate": 0.99,
+          "drop_rate": 0.01,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.04,
+          "mean_slip": 0.027740634955620937,
+          "mean_energy": 81.61009999999999,
+          "mean_peak_force": 11.045,
+          "mean_reward": 10.379079460177515
+        },
+        "small_part": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.009727608150865102,
+          "mean_energy": 50.50149999999999,
+          "mean_peak_force": 5.81,
+          "mean_reward": 11.064769687452893
+        }
+      }
+    },
+    "rl_no_randomisation": {
+      "episodes": 600,
+      "success_rate": 0.9833333333333333,
+      "drop_rate": 0.013333333333333334,
+      "crush_rate": 0.0033333333333333335,
+      "significant_slip_rate": 0.10833333333333334,
+      "mean_slip": 0.04468302488069523,
+      "mean_energy": 69.41005833333334,
+      "mean_peak_force": 8.47,
+      "mean_reward": 10.246306837257064,
+      "fragile_crush_rate": 0.01,
+      "by_category": {
+        "fragile_glass": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.003914925181687579,
+          "mean_energy": 58.3509,
+          "mean_peak_force": 6.67,
+          "mean_reward": 11.02412632046718
+        },
+        "soft_fruit": {
+          "episodes": 100,
+          "success_rate": 0.98,
+          "drop_rate": 0.0,
+          "crush_rate": 0.02,
+          "significant_slip_rate": 0.06,
+          "mean_slip": 0.02403718689995496,
+          "mean_energy": 49.81085,
+          "mean_peak_force": 6.015,
+          "mean_reward": 10.228897587812142
+        },
+        "slippery_bottle": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.12,
+          "mean_slip": 0.04558848616820718,
+          "mean_energy": 98.27420000000001,
+          "mean_peak_force": 10.46,
+          "mean_reward": 10.618450055327173
+        },
+        "heavy_tool": {
+          "episodes": 100,
+          "success_rate": 0.94,
+          "drop_rate": 0.06,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.32,
+          "mean_slip": 0.10824847704100239,
+          "mean_energy": 90.59659999999998,
+          "mean_peak_force": 11.505,
+          "mean_reward": 8.952938091835989
+        },
+        "rigid_box": {
+          "episodes": 100,
+          "success_rate": 0.98,
+          "drop_rate": 0.02,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.13,
+          "mean_slip": 0.043409073993319246,
+          "mean_energy": 60.22795,
+          "mean_peak_force": 7.735,
+          "mean_reward": 10.439836704026723
+        },
+        "small_part": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.02,
+          "mean_slip": 0.0429,
+          "mean_energy": 59.199850000000005,
+          "mean_peak_force": 8.435,
+          "mean_reward": 10.213592264073183
+        }
+      }
+    },
+    "physics_heuristic": {
+      "episodes": 600,
+      "success_rate": 0.9683333333333334,
+      "drop_rate": 0.03166666666666667,
+      "crush_rate": 0.0,
+      "significant_slip_rate": 0.09666666666666666,
+      "mean_slip": 0.04030909986954473,
+      "mean_energy": 49.14824400471884,
+      "mean_peak_force": 5.257218308065867,
+      "mean_reward": 10.552050270984722,
+      "fragile_crush_rate": 0.0,
+      "by_category": {
+        "fragile_glass": {
+          "episodes": 100,
+          "success_rate": 0.97,
+          "drop_rate": 0.03,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.05,
+          "mean_slip": 0.03254344763672979,
+          "mean_energy": 29.77391886130181,
+          "mean_peak_force": 2.995304773155872,
+          "mean_reward": 10.850932774234618
+        },
+        "soft_fruit": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.00038228607562905393,
+          "mean_energy": 20.030320181036327,
+          "mean_peak_force": 2.0030320181036325,
+          "mean_reward": 11.758107013525049
+        },
+        "slippery_bottle": {
+          "episodes": 100,
+          "success_rate": 0.94,
+          "drop_rate": 0.06,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.24,
+          "mean_slip": 0.08326593908810459,
+          "mean_energy": 94.62331328461012,
+          "mean_peak_force": 10.575959758719941,
+          "mean_reward": 9.21145648423226
+        },
+        "heavy_tool": {
+          "episodes": 100,
+          "success_rate": 0.93,
+          "drop_rate": 0.07,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.17,
+          "mean_slip": 0.0703452872539896,
+          "mean_energy": 83.36086890589517,
+          "mean_peak_force": 9.112896846594866,
+          "mean_reward": 9.1782884241133
+        },
+        "rigid_box": {
+          "episodes": 100,
+          "success_rate": 0.97,
+          "drop_rate": 0.03,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.12,
+          "mean_slip": 0.04789712310564495,
+          "mean_energy": 47.10104279546966,
+          "mean_peak_force": 4.856116451820887,
+          "mean_reward": 10.583198994031784
+        },
+        "small_part": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.007420516057170422,
+          "mean_energy": 20.0,
+          "mean_peak_force": 2.0,
+          "mean_reward": 11.73031793577132
+        }
+      }
+    },
+    "fixed_force_9n": {
+      "episodes": 600,
+      "success_rate": 0.8166666666666667,
+      "drop_rate": 0.035,
+      "crush_rate": 0.14833333333333334,
+      "significant_slip_rate": 0.07333333333333333,
+      "mean_slip": 0.030032328120481424,
+      "mean_energy": 78.255,
+      "mean_peak_force": 9.0,
+      "mean_reward": 5.980520776469393,
+      "fragile_crush_rate": 0.445,
+      "by_category": {
+        "fragile_glass": {
+          "episodes": 100,
+          "success_rate": 0.48,
+          "drop_rate": 0.0,
+          "crush_rate": 0.52,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.0,
+          "mean_energy": 65.01,
+          "mean_peak_force": 9.0,
+          "mean_reward": -3.3954652436172306
+        },
+        "soft_fruit": {
+          "episodes": 100,
+          "success_rate": 0.63,
+          "drop_rate": 0.0,
+          "crush_rate": 0.37,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.0,
+          "mean_energy": 71.94,
+          "mean_peak_force": 9.0,
+          "mean_reward": 0.6145098256458738
+        },
+        "slippery_bottle": {
+          "episodes": 100,
+          "success_rate": 0.86,
+          "drop_rate": 0.14,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.31,
+          "mean_slip": 0.1242139678635637,
+          "mean_energy": 81.48,
+          "mean_peak_force": 9.0,
+          "mean_reward": 7.445384128545745
+        },
+        "heavy_tool": {
+          "episodes": 100,
+          "success_rate": 0.93,
+          "drop_rate": 0.07,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.13,
+          "mean_slip": 0.05531579509158245,
+          "mean_energy": 83.1,
+          "mean_peak_force": 9.0,
+          "mean_reward": 9.241536819633671
+        },
+        "rigid_box": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.0006642057677423824,
+          "mean_energy": 84.0,
+          "mean_peak_force": 9.0,
+          "mean_reward": 10.989343176929031
+        },
+        "small_part": {
+          "episodes": 100,
+          "success_rate": 1.0,
+          "drop_rate": 0.0,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.0,
+          "mean_slip": 0.0,
+          "mean_energy": 84.0,
+          "mean_peak_force": 9.0,
+          "mean_reward": 10.987815951679268
+        }
+      }
+    },
+    "random": {
+      "episodes": 600,
+      "success_rate": 0.45,
+      "drop_rate": 0.39,
+      "crush_rate": 0.16,
+      "significant_slip_rate": 0.43166666666666664,
+      "mean_slip": 0.18544101354956893,
+      "mean_energy": 31.520566666666674,
+      "mean_peak_force": 6.970833333333333,
+      "mean_reward": -2.2991488494671946,
+      "fragile_crush_rate": 0.395,
+      "by_category": {
+        "fragile_glass": {
+          "episodes": 100,
+          "success_rate": 0.36,
+          "drop_rate": 0.27,
+          "crush_rate": 0.37,
+          "significant_slip_rate": 0.35,
+          "mean_slip": 0.1458477764466544,
+          "mean_energy": 22.804949999999998,
+          "mean_peak_force": 6.42,
+          "mean_reward": -5.349349486154954
+        },
+        "soft_fruit": {
+          "episodes": 100,
+          "success_rate": 0.51,
+          "drop_rate": 0.07,
+          "crush_rate": 0.42,
+          "significant_slip_rate": 0.07,
+          "mean_slip": 0.030899012927615134,
+          "mean_energy": 28.782950000000007,
+          "mean_peak_force": 7.235,
+          "mean_reward": -1.808905803761721
+        },
+        "slippery_bottle": {
+          "episodes": 100,
+          "success_rate": 0.23,
+          "drop_rate": 0.77,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.81,
+          "mean_slip": 0.3582621117169456,
+          "mean_energy": 27.8557,
+          "mean_peak_force": 6.575,
+          "mean_reward": -6.799181827490264
+        },
+        "heavy_tool": {
+          "episodes": 100,
+          "success_rate": 0.35,
+          "drop_rate": 0.65,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.72,
+          "mean_slip": 0.3061894151555054,
+          "mean_energy": 38.8606,
+          "mean_peak_force": 6.98,
+          "mean_reward": -4.062240660622021
+        },
+        "rigid_box": {
+          "episodes": 100,
+          "success_rate": 0.43,
+          "drop_rate": 0.57,
+          "crush_rate": 0.0,
+          "significant_slip_rate": 0.62,
+          "mean_slip": 0.26423219902287187,
+          "mean_energy": 32.7169,
+          "mean_peak_force": 6.775,
+          "mean_reward": -2.0770487960914874
+        },
+        "small_part": {
+          "episodes": 100,
+          "success_rate": 0.82,
+          "drop_rate": 0.01,
+          "crush_rate": 0.17,
+          "significant_slip_rate": 0.02,
+          "mean_slip": 0.0072155660278212215,
+          "mean_energy": 38.10230000000001,
+          "mean_peak_force": 7.84,
+          "mean_reward": 6.301833477317282
+        }
+      }
+    }
+  },
+  "fixed_force_sweep": [
+    {
+      "force": 3.0,
+      "success_rate": 0.5983333333333334,
+      "drop_rate": 0.40166666666666667,
+      "crush_rate": 0.0
+    },
+    {
+      "force": 5.0,
+      "success_rate": 0.76,
+      "drop_rate": 0.24,
+      "crush_rate": 0.0
+    },
+    {
+      "force": 7.0,
+      "success_rate": 0.8833333333333333,
+      "drop_rate": 0.095,
+      "crush_rate": 0.021666666666666667
+    },
+    {
+      "force": 9.0,
+      "success_rate": 0.8166666666666667,
+      "drop_rate": 0.035,
+      "crush_rate": 0.14833333333333334
+    },
+    {
+      "force": 11.0,
+      "success_rate": 0.7183333333333334,
+      "drop_rate": 0.016666666666666666,
+      "crush_rate": 0.265
+    },
+    {
+      "force": 13.0,
+      "success_rate": 0.65,
+      "drop_rate": 0.0,
+      "crush_rate": 0.35
+    },
+    {
+      "force": 16.0,
+      "success_rate": 0.6133333333333333,
+      "drop_rate": 0.0,
+      "crush_rate": 0.38666666666666666
+    }
+  ],
+  "runtime_seconds": 190.9
+}
